@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796059602|182269522';
+const CACHE_VERSION = '1796828062|195265940';
 /** @type {string} */
 const CACHE_PREFIX = 'FirePlan-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
